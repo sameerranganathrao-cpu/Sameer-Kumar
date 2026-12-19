@@ -1,0 +1,6 @@
+{
+  "name": "CS Study Vault",
+  "description": "A 3-year academic document hub with quick access to important files, embedded PDF lab records, step-by-step user guides, and interactive practical tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
